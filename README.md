@@ -3,7 +3,7 @@
 
 A live map of the International Space Station in your terminal.
 
-![ISS tracker map](screenshot.png)
+![ISS tracker map](screenshotofmap.png)
 
 ## What to install
 - Python 3
